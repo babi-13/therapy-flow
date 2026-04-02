@@ -1,21 +1,11 @@
-# React + TypeScript + Vite
+TherapyFlow app:
+- **Features**: Mentions the nature-inspired glassmorphism UI, AI chatbot, mood tracking, and real-time functions.
+- 
+- **Tech Stack**: Details your setup dividing the frontend (React, Vite, Framer Motion, Firebase, Chart.js) and the backend (Node, Express, Socket.io, OpenAI).
+To run the application:
+Backend: cd server && node index.js
+Frontend: cd client && npm run dev
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
-
-While this project uses React, Vite supports many popular JS frameworks. [See all the supported frameworks](https://vitejs.dev/guide/#scaffolding-your-first-vite-project).
-
-## Deploy Your Own
-
-Deploy your own Vite project with Vercel.
-
-[![Deploy with Vercel](https://vercel.com/button)](https://vercel.com/new/clone?repository-url=https://github.com/vercel/examples/tree/main/framework-boilerplates/vite-react&template=vite-react)
-
-_Live Example: https://vite-react-example.vercel.app_
-
-### Deploying From Your Terminal
-
-You can deploy your new Vite project with a single command from your terminal using [Vercel CLI](https://vercel.com/download):
-
-```shell
-$ vercel
-```
+- **Project Structure**: Provides a clean directory tree outlining the `client/` and `server/` separation.
+- 
+- **Instructions**: Properly explains how anyone cloning the repository can install dependencies with your new `npm run install:all` command and run both services concurrently using `npm run dev` along with a guide on required environment variables.
