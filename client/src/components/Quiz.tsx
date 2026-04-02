@@ -1,7 +1,7 @@
 import React, { useState } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
 import { useNavigate } from 'react-router-dom';
-import { Leaf, CheckCircle, ArrowRight, Home, Sparkles } from 'lucide-react';
+import { CheckCircle, ArrowRight, Home, Sparkles } from 'lucide-react';
 
 const questions = [
   { id: 1, text: "How often have you felt overwhelmed lately?", emoji: "😰", options: ["Never", "Rarely", "Sometimes", "Often", "Always"] },
